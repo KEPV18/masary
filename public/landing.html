@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مصاري — المصاريف الذكية</title>
+  <meta name="description" content="تطبيق مصاريف ذكي مصمم خصيصاً للسوق المصري. تتبع مصاريفك، управля محافظك، ووفّر أكثر — كله بالعربي.">
+  <meta name="keywords" content="مصاري, مصاريف, مصر, فوري, إنستاباي, بنوك مصرية, تتبع مصاريف, ميزانية">
+  <meta property="og:title" content="مصاري — المصاريف الذكية">
+  <meta property="og:description" content="تطبيق مصاريف ذكي مصمم خصيصاً للسوق المصري. كله بالعربي.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #0a0a0a;
+      color: #f5f5f5;
+      direction: rtl;
+      line-height: 1.6;
+    }
+    .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+    
+    /* Hero */
+    .hero { text-align: center; padding: 60px 20px 40px; }
+    .hero-emoji { font-size: 64px; margin-bottom: 16px; }
+    .hero h1 { font-size: 42px; font-weight: 800; margin-bottom: 8px; }
+    .hero h1 span { color: #22c55e; }
+    .hero p { font-size: 18px; color: #888; margin-bottom: 24px; }
+    .hero .tagline { font-size: 22px; color: #22c55e; margin-bottom: 32px; font-weight: 600; }
+    
+    .cta-btn {
+      display: inline-block;
+      background: #22c55e;
+      color: #000;
+      padding: 16px 48px;
+      border-radius: 16px;
+      font-size: 20px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(34, 197, 94, 0.3); }
+    
+    /* Features */
+    .features { padding: 40px 0; }
+    .feature {
+      background: #141414;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .feature-icon { font-size: 32px; flex-shrink: 0; }
+    .feature h3 { font-size: 18px; margin-bottom: 4px; }
+    .feature p { font-size: 14px; color: #888; }
+    
+    /* Pricing */
+    .pricing { padding: 40px 0; text-align: center; }
+    .pricing h2 { font-size: 28px; margin-bottom: 24px; }
+    .plan {
+      background: #141414;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .plan.popular { border: 2px solid #22c55e; }
+    .plan .price { font-size: 40px; font-weight: 800; color: #22c55e; }
+    .plan .price small { font-size: 16px; color: #888; font-weight: 400; }
+    .plan ul { list-style: none; padding: 16px 0; }
+    .plan li { padding: 6px 0; font-size: 15px; }
+    .plan li::before { content: '✓ '; color: #22c55e; }
+    
+    /* FAQ */
+    .faq { padding: 40px 0; }
+    .faq h2 { font-size: 28px; margin-bottom: 24px; text-align: center; }
+    .faq-item {
+      background: #141414;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 8px;
+    }
+    .faq-q { font-weight: 600; font-size: 16px; }
+    .faq-a { font-size: 14px; color: #888; margin-top: 4px; }
+    
+    footer { text-align: center; padding: 40px 0; color: #444; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="hero-emoji">💰</div>
+      <h1>مص<span>اري</span></h1>
+      <div class="tagline">المصاريف الذكية — مصممة لمصر 🇪🇬</div>
+      <p>تتبع مصاريفك، اداري محافظك، ووفّر أكثر.<br>كله بالعربي. كله مجاني للبدء.</p>
+      <a href="#start" class="cta-btn">ابدأ دلوقتي →</a>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">🤖</div>
+        <div>
+          <h3>تصنيف تلقائي</h3>
+          <p>اكتب "قهوة" ولوحدها يتصنف — مش محتاج تعمل حاجة</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">👛</div>
+        <div>
+          <h3>محافظ مصرية</h3>
+          <p>كاش، فوري، بنك CIB، فيزا، فودافون كاش — كلها جاهزة</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <div>
+          <h3>تحليل ذكي</h3>
+          <p>شوف مصاريفك إيه الأكتر، واقدر تعمل شنطة أحسن</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🌙</div>
+        <div>
+          <h3>Dark Mode أصلي</h3>
+          <p>مصمم غامق — مريح للعين، سريع في التحميل</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📱</div>
+        <div>
+          <h3>يشتغل من غير نت</h3>
+          <p>بياناتك على جهازك — مش محتاج إنترنت عادي</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔒</div>
+        <div>
+          <h3>خصوصيتك عندك</h3>
+          <p>مش بنبع بياناتك لأي حد — أمان كامل</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing">
+      <h2>الأسعار</h2>
+      <div class="plan">
+        <h3>مجاني</h3>
+        <div class="price">0 <small>ج/شهر</small></div>
+        <ul>
+          <li>محافظتين</li>
+          <li>50 مصروف/شهر</li>
+          <li>تصنيف تلقائي</li>
+          <li>تصدير بيانات</li>
+        </ul>
+        <a href="#start" class="cta-btn" style="font-size:16px; padding:12px 32px;">ابدأ مجاناً</a>
+      </div>
+      <div class="plan popular">
+        <div style="background:#22c55e;color:#000;display:inline-block;padding:2px 12px;border-radius:8px;font-size:12px;font-weight:600;margin-bottom:8px;">الأكتر شعبية</div>
+        <h3>برو</h3>
+        <div class="price">30 <small>ج/شهر</small></div>
+        <ul>
+          <li>محافظ غير محدودة</li>
+          <li>مصاريف غير محدودة</li>
+          <li>تحليلات متقدمة</li>
+          <li>تنبيهات المصاريف الثابتة</li>
+          <li>بيقمنت الكريديت كارد</li>
+          <li>نسخ احتياطي سحابي</li>
+        </ul>
+        <a href="#start" class="cta-btn" style="font-size:16px; padding:12px 32px;">اشترك برو</a>
+      </div>
+    </div>
+
+    <div class="faq">
+      <h2>أسئلة شائعة</h2>
+      <div class="faq-item">
+        <div class="faq-q">مصاري بيشتغل من غير نت؟</div>
+        <div class="faq-a">أيوه! البيانات محفوظة على جهازك. مش محتاج إنترنت عشان تتبع مصاريفك.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">بياناتي في أمان؟</div>
+        <div class="faq-a">طبعاً. مش بنبع بياناتك لأي حد ولا بنشاركها. الخصوصية أولوية.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">هل ممكن أشيل مصاريفي ببلاغة واحدة؟</div>
+        <div class="faq-a">أيوه، اكتب المبلغ والكلمة ولوحدها يتصنف — "قهوة 30" → أكل 🍽️</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">مش هتحصل بياناتي؟</div>
+        <div class="faq-a">لا. البيانات على جهازك بس. لو مشتركت برو، بنعمل نسخ احتياطي مشفر على السحابة.</div>
+      </div>
+    </div>
+
+    <div style="text-align:center;padding:40px 0;">
+      <div style="font-size:48px;margin-bottom:12px;">💰</div>
+      <h2 style="margin-bottom:8px;">ابدأ دلوقتي — مجاناً</h2>
+      <p style="color:#888;margin-bottom:24px;">محدش بيندم إنه تتبع مصاريفه.</p>
+      <a href="#start" class="cta-btn">ابدأ مجاناً →</a>
+    </div>
+
+    <footer>
+      <p>© 2026 مصاري (Masary) — مصنوع ب❤️ في مصر</p>
+      <p style="margin-top:4px;">تواصل: <a href="mailto:hello@masary.app" style="color:#22c55e;">hello@masary.app</a></p>
+    </footer>
+  </div>
+</body>
+</html>
